@@ -1,0 +1,67 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: GPL-3.0-only | Copyright (C) 2026 HEL'RMAN -->
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OQ:OpenQuantum</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#090b12;color:#f2f4ff;font:15px system-ui}
+main{display:grid;grid-template-columns:1fr 320px;min-height:100vh}
+section{position:relative;min-height:440px;background:radial-gradient(ellipse,#151a30,transparent 70%)}
+canvas{position:absolute;width:100%;height:100%;touch-action:none;cursor:grab}
+header,footer{position:absolute;left:5%;pointer-events:none}header{top:5%}footer{bottom:4%;color:#a7afc9;font-size:13px}
+aside{padding:36px 26px;background:#11141f;border-left:1px solid #25283a}
+h1{font-size:clamp(28px,4vw,60px);letter-spacing:-.06em;margin:4px 0}
+small,h2{font:12px monospace;letter-spacing:.13em;text-transform:uppercase;color:#84edda}
+h2{margin:28px 0 14px}button,.pick{display:block;width:100%;background:#212638;border:1px solid #363d54;color:inherit;padding:12px;border-radius:9px;cursor:pointer;text-align:center;font:inherit;margin:8px 0}
+button:hover,.pick:hover{border-color:#84edda}#hit{background:#84edda;color:#101524;font-weight:650}
+input[type=range],audio{width:100%;accent-color:#84edda;margin:12px 0}
+output{float:right;color:#84edda}p{color:#afb6cc;font-size:13px;overflow-wrap:anywhere}
+meter{width:100%;height:10px}
+@media(max-width:750px){main{display:block}section{height:65vh}aside{padding-top:12px}}
+.formas{display:flex;gap:8px}.formas .pick{margin:0}#aviso{color:#ff9974}#aviso:empty{display:none}
+#stage{position:sticky;top:0;height:100vh}
+#stage.claro header,#stage.claro footer{color:#121427}
+#fondo{vertical-align:middle;width:50%;height:34px;border:none;background:none;cursor:pointer}
+.menu-signature{display:block;margin-top:22px;padding-top:14px;border-top:1px solid #25283a;color:#a7afc9;font:12px monospace;letter-spacing:.13em;text-transform:uppercase;pointer-events:none;user-select:none}
+.instagram-link{display:inline-flex;align-items:center;gap:7px;margin-top:12px;color:#a7afc9;font-size:13px;text-decoration:none;pointer-events:auto;transition:color .15s ease}
+.instagram-link:hover,.instagram-link:focus-visible{color:#e879a8;text-decoration:underline}
+.instagram-link svg{width:17px;height:17px;flex:none}
+.legal-notice{display:block;margin-top:8px;color:#7f879e;font:10px/1.5 system-ui;letter-spacing:normal;text-transform:none}
+.legal-notice a{color:inherit;text-underline-offset:2px}
+.stage-logo{display:block;width:min(42vw,450px);height:auto}
+.menu-brand{display:block;white-space:nowrap;margin:0 0 24px;color:#f2f4ff;font-size:20px;font-weight:650;letter-spacing:.02em;text-align:center}
+@media(max-width:750px){#stage{position:relative;height:55vh;min-height:240px}.stage-logo{width:min(78vw,420px)}}
+</style>
+<main>
+<section id="stage"><canvas id="view"></canvas>
+<header><img class="stage-logo" src="assets/open-quantum-logo.svg" alt="OQ — Open Quantum by HeLR'MaN"></header>
+<footer>Arrastra para girar · Espacio para lanzar un pulso</footer></section>
+<aside>
+<strong class="menu-brand">OQ - OpenQuantum</strong>
+<small>Partículas 3D</small>
+<h2>01 / Forma</h2>
+<div class="formas">
+<label class="pick">Imagen A<input hidden type="file" id="fotoA" accept="image/png,image/jpeg,image/webp"></label>
+<label class="pick">Imagen B<input hidden type="file" id="fotoB" accept="image/png,image/jpeg,image/webp"></label>
+</div>
+<p id="nombres" aria-live="polite">A · 01.png → B · 02.png</p>
+<p id="aviso" role="alert"></p>
+<label>Mezcla A → B<input id="mix" type="range" min="0" max="1" step=".01" value="0"></label>
+<label>Partículas <output id="cantidadValor" for="cantidad">12.500</output><input id="cantidad" type="range" min="2500" max="50000" step="2500" value="12500"></label>
+<button id="swap">Transformar</button>
+<button id="restaurar">Restaurar logotipos</button>
+<h2>04 / Música local</h2>
+<label class="pick">Elegir pista<input hidden type="file" id="track" accept="audio/*,.aif,.aiff,.aifc"></label>
+<p>AIFF, AIF, AIFC y audio del navegador</p>
+<audio id="player" controls></audio>
+<meter id="level" min="0" max="1" value="0"></meter>
+<p id="info" role="status">Sin pista · Pulso de demostración</p>
+<small class="menu-signature" aria-label="Open Quantum, author signature">Open Quantum · by HEL'RMAN</small>
+<a class="instagram-link" href="https://www.instagram.com/fkn.rman" target="_blank" rel="noopener noreferrer" aria-label="fkn.rman, abre en una pestaña nueva">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r=".8" fill="currentColor" stroke="none"/></svg><span>fkn.rman</span></a>
+<small class="legal-notice">Copyright © 2026 HEL'RMAN · GPL-3.0-only · No warranty · <a href="LICENSE">License</a></small>
+</aside></main>
+<script src="assets/formas.js"></script><script src="QuantumRust.js"></script><script src="motor.js"></script><script src="aiff.js"></script><script src="app.js"></script>
+
+</html>

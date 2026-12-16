@@ -1,0 +1,9 @@
+OQ Rust 0.1.0 — 2026-12-16
+- First independent Rust/WebAssembly implementation of particle projection and audio-band energy analysis.
+- Keeps Forma, A/B blending, local images, local audio, music response, pointer rotation, fixed author signature, and visible control panel.
+- Adds the `fkn.rman` Instagram link and a 2,500–50,000 particle-count slider.
+- Uses the GNU General Public License v3.0 only.
+- Names the application OQ, pairs its monogram with the Open Quantum logo wordmark, and prepares the Open.Quantum GitHub repository.
+- Adds a macOS installer package and a Debian package for release distribution.
+- Offline WebAssembly build completed with `./compilar.sh` and local `rust-src`.
+- Next: verify image and AIFF loading and music response in Chromium.
