@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=OQ - OpenQuantum
+Comment=Music-reactive particle visualizer
+Exec=open-quantum
+Icon=open-quantum
+Terminal=false
+Categories=AudioVideo;Graphics;Video;
