@@ -1,8 +1,8 @@
 # OQ
 
-OQ is a local music-reactive particle visualizer built with Rust, WebAssembly, Canvas, and Web Audio. Its logo combines the OQ monogram with the Open Quantum wordmark. It keeps the original Forma and Música local sections, the fixed `Open Quantum · by HEL'RMAN` signature, and the original typography. The menu footer links to [FKN-RMAN on Instagram](https://www.instagram.com/fkn.rman), labeled `fkn.rman`, with an inline icon. The control panel remains visible. It has a particle-count slider and no color controls or fullscreen button.
+OQ is an offline music-reactive particle visualizer built with Rust, WebAssembly, Canvas, and Web Audio. The interface provides local image and audio selection, A/B blending, particle-count control, pointer rotation, and a profile link. The logo combines the OQ monogram and Open Quantum wordmark. The menu footer includes the fixed author signature, GPL-3.0-only notice, and license link.
 
-The GitHub repository is named `Open.Quantum`; the application name is `OQ`, with `Open Quantum` as its logo wordmark. The local project folder is `Open Quantum`; the separate JavaScript edition remains in its own private folder.
+The GitHub repository is named `Open.Quantum`. The local project directory is `OpenQuantum`; the application name is `OQ`, with `Open Quantum` as its logo wordmark.
 
 Copyright © 2026 HEL'RMAN. This project is licensed under the GNU General Public License v3.0 only. See [LICENSE](LICENSE). The menu footer displays the copyright holder, license identifier, warranty notice, and a link to the full license text.
 
@@ -30,7 +30,3 @@ cargo test --offline
 ```
 
 The script builds offline and embeds the resulting module in `QuantumRust.js`, allowing the browser to open the project directly from disk.
-
-## Project separation
-
-The JavaScript edition is maintained separately and is not included in this repository. This repository contains only the Rust/WebAssembly edition and its assets.
