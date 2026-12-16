@@ -1,0 +1,16 @@
+<!-- SPDX-License-Identifier: GPL-3.0-only | Copyright (C) 2026 HEL'RMAN -->
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="170" viewBox="0 0 600 170" role="img" aria-labelledby="title desc">
+  <title id="title">OQ — Open Quantum by HeLR'MaN</title>
+  <desc id="desc">A separated white O and teal Q monogram beside the Open Quantum wordmark and author signature.</desc>
+  <g fill="none" stroke-width="8">
+    <circle cx="55" cy="69" r="36" stroke="#f2f4ff"/>
+    <circle cx="139" cy="69" r="36" stroke="#84edda"/>
+    <path d="M160 94 185 119" stroke="#84edda" stroke-linecap="round"/>
+    <path d="M116 70c12-22 39-30 60-16" stroke="#f2f4ff" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <circle cx="174" cy="47" r="5" fill="#f2f4ff"/>
+  <path d="M207 25v98" stroke="#363d54" stroke-width="2"/>
+  <text x="235" y="60" fill="#f2f4ff" font-family="system-ui,sans-serif" font-size="37" font-weight="650" letter-spacing="-1.6">OPEN</text>
+  <text x="235" y="101" fill="#84edda" font-family="system-ui,sans-serif" font-size="29" font-weight="450" letter-spacing="4">QUANTUM</text>
+  <text x="236" y="143" fill="#84edda" font-family="system-ui,sans-serif" font-size="29" font-weight="450" letter-spacing=".5">by HeLR'MaN</text>
+</svg>
